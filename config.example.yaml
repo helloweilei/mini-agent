@@ -1,0 +1,4 @@
+llm:
+  provider: "deepseek"
+  model: "deepseek-chat" # 或者 "deepseek-coder"
+  api_key: "xxxx" # 在这里替换为你的 DeepSeek API key
